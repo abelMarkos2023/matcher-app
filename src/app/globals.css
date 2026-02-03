@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@heroui/styles"; 
 
 :root {
   --background: #ffffff;
@@ -18,9 +19,18 @@
     --foreground: #ededed;
   }
 }
+:root {
+  /* Your default theme */
+  --background: white;
+  --foreground: black;
+}
 
-body {
+[data-theme='dark'] {
+  --background: black;
+  --foreground: white;
+}
+/* body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
-}
+} */
